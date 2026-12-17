@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T18:24:32.108627+00:00",
+  "as_of": "2026-12-17T22:47:16.783951+00:00",
   "datasets": {
     "forward": {
       "completed": 187,
@@ -8,7 +8,7 @@
       "status": "ok"
     },
     "market_binance": {
-      "manifest": "market_binance/versions/b381e77156b4db86dd6442cff8dc77333cbb33f1ab3b924a59dd9f06c7147cb0.json",
+      "manifest": "market_binance/versions/4b10bdfd1f71bea1bfabcd78610ad38e140757656ddc043cf24be6f4f246113f.json",
       "missing_funding_rows": 16,
       "rows": 816,
       "stale": false,
@@ -23,17 +23,17 @@
       "status": "cached"
     },
     "option_instruments": {
-      "manifest": "option_instruments/versions/63b4a56c2ff167e9a94bebc355f171fabd1dc70abe66ecade8b800988aba65bf.json",
-      "rows": 1056,
+      "manifest": "option_instruments/versions/a857013ebd1a38c702864135208f404c3e94b7020294ab3d8bea4b6ba59d0998.json",
+      "rows": 1058,
       "status": "ok"
     },
     "option_quotes": {
-      "manifest": "option_quotes/versions/4c57880d69f3380a56bad0ce9af86b930a0d02f246cb611ff2a1b202ad354d27.json",
-      "rows": 482,
+      "manifest": "option_quotes/versions/1fbab35a582e31392e3bd1a5ae8d398acd2151d03348db86b696099ea12e5ab0.json",
+      "rows": 483,
       "status": "ok"
     },
     "option_settlements": {
-      "manifest": "option_settlements/versions/8f2ae9587215874ddccf79d81bb060154076a92c175c3dc590a207b33e4959c8.json",
+      "manifest": "option_settlements/versions/7a6b69f374df7cf0bc6d5ff7e1181964e479aa22d443bb7fbc457df352b82e37.json",
       "rows": 100,
       "status": "ok"
     }
