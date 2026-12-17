@@ -1,0 +1,28 @@
+{
+  "api_error": "HTTPError: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&startTime=1792281600000&endTime=1797465599999&limit=1000",
+  "checksum_verified": true,
+  "dataset": "market_binance",
+  "funding_unit": "sum of realized funding fractions per UTC day",
+  "missing_archive_files": [
+    "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-12.zip",
+    "monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-12.zip",
+    "daily/klines/BTCUSDT/1d/BTCUSDT-1d-2026-12-16.zip",
+    "daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-16.zip"
+  ],
+  "note": "Current-vintage official archives. Monthly funding publication can lag prices; missing values are not filled.",
+  "observation_end": "2026-12-15T00:00:00+00:00",
+  "oi_note": "Last published intraday USD open-interest observation per UTC day.",
+  "price_instrument": "USDT perpetual",
+  "retrieved_at": "2026-12-17T05:46:12.065819+00:00",
+  "rows": 815,
+  "schema_version": 1,
+  "sha256": "0d3eea98f7a2c507849cd1f1302eed14ea638720887672fe14e0e0c8e0297227",
+  "source": "binance",
+  "symbol": "BTCUSDT",
+  "synthetic": false,
+  "transport": "official public archive",
+  "validation": "passed",
+  "version_id": "a38d405276e58068691543c327f71d47c1d4ca8b6e92e5d1ec8e0f8c561a2d4c",
+  "vintage": "current; revisions retained as immutable snapshots",
+  "volume_unit": "USDT quote turnover"
+}
