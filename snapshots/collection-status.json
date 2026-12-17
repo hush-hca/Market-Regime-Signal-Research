@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T17:56:24.958417+00:00",
+  "as_of": "2026-12-17T00:00:01.757918+00:00",
   "datasets": {
     "forward": {
       "completed": 185,
@@ -8,32 +8,33 @@
       "status": "ok"
     },
     "market_binance": {
-      "manifest": "market_binance/versions/7751cf533e7a14e09c49523ac49914aec2a18ddf24804c49ff387b983bc356ef.json",
+      "manifest": "market_binance/versions/8a7e9a62428f93cc73c7e7ff41a5c5c30d2ea3a372443a0b646e521bf728d563.json",
       "missing_funding_rows": 15,
       "rows": 815,
       "stale": false,
       "status": "ok"
     },
     "market_bybit": {
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/kline?category=linear&symbol=BTCUSDT&interval=D&start=1792195200000&end=1797379199999&limit=1000",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/kline?category=linear&symbol=BTCUSDT&interval=D&start=1792281600000&end=1797465599999&limit=1000",
       "status": "error"
     },
     "onchain": {
-      "rows": 1095,
-      "status": "cached"
+      "manifest": "onchain/versions/c1d8a0c9c9aee39f0881f1a8b6ca7514e7751b8255537bb7085ab9efebe68ae2.json",
+      "rows": 1094,
+      "status": "ok"
     },
     "option_instruments": {
-      "manifest": "option_instruments/versions/6986455f8608af0c8216b667a9cc2dc0c46f16f1b3292df58139d4ee36006a04.json",
+      "manifest": "option_instruments/versions/9d7072451ca5ff59c5ae8b46145abc5cf527f36b71a411aa6136af6effea5eac.json",
       "rows": 1050,
       "status": "ok"
     },
     "option_quotes": {
-      "manifest": "option_quotes/versions/6b3f29900e191927edfc022997731086956b60b1037298946026ef7328a3f632.json",
-      "rows": 467,
+      "manifest": "option_quotes/versions/dd2225c00c77800e0abff8ea066002261ba7fc4408ed3033a2cad6358562a2db.json",
+      "rows": 465,
       "status": "ok"
     },
     "option_settlements": {
-      "manifest": "option_settlements/versions/69163d0342ca18fa273b76167777ebac2a9d0e7cd37fe7b1a2238cd73c8aaf32.json",
+      "manifest": "option_settlements/versions/9a3f4a78b66056a32955dc09ce005548a2698029cf521dcc4aa8dc4b8dc38335.json",
       "rows": 100,
       "status": "ok"
     }
