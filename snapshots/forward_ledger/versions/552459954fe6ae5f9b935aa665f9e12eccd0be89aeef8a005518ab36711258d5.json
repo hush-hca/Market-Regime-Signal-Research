@@ -1,0 +1,13 @@
+{
+  "dataset": "forward_ledger",
+  "note": "Paper observations, not actual fills. Overlapping horizons; gross price changes exclude funding and costs.",
+  "protocol": "frozen-kmeans-v1",
+  "retrieved_at": "2026-12-18T19:44:46.034519+00:00",
+  "rows": 711,
+  "schema_version": 1,
+  "sha256": "8b9563454d62317f91cd01b04f3fc8fc1b9d13e76376742bdba1ed42ac6c107a",
+  "source": "as-recorded collector",
+  "synthetic": false,
+  "validation": "passed",
+  "version_id": "552459954fe6ae5f9b935aa665f9e12eccd0be89aeef8a005518ab36711258d5"
+}
