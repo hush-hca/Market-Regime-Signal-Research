@@ -1,0 +1,13 @@
+{
+  "dataset": "option_settlements",
+  "license": "Provider public API terms; review before redistribution",
+  "retrieved_at": "2026-12-18T23:40:41.979389+00:00",
+  "rows": 100,
+  "schema_version": 1,
+  "sha256": "e7f5c1da62542d329569e82e4810e6bf15747f8dd90c582da4277bfa783d846a",
+  "source": "deribit",
+  "synthetic": false,
+  "validation": "passed",
+  "version_id": "3df3c92f4251f4f8f9ec3debc14ff29e802a16890a9066505e593ce5aacdf8f9",
+  "vintage": "observed live"
+}
