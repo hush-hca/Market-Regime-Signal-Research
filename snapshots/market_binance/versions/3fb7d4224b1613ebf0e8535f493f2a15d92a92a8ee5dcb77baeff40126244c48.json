@@ -1,0 +1,20 @@
+{
+  "dataset": "market_binance",
+  "downloaded_at": "2026-12-21T15:03:20.058122+00:00",
+  "funding_unit": "sum of realized funding fractions per UTC day",
+  "note": "Current-vintage API history; publication delays and historical revisions are not independently reconstructed.",
+  "observation_end": "2026-12-20T00:00:00+00:00",
+  "oi_note": "Binance recent OI only; no historical backfill assumed.",
+  "price_instrument": "USDT perpetual",
+  "retrieved_at": "2026-12-21T15:03:17.468335+00:00",
+  "rows": 820,
+  "schema_version": 1,
+  "sha256": "dd6b68040ac23b38416a1aa2fe907a7c587fe8cbde39e64f836feaf6fda238cb",
+  "source": "binance",
+  "symbol": "BTCUSDT",
+  "synthetic": false,
+  "validation": "passed",
+  "version_id": "3fb7d4224b1613ebf0e8535f493f2a15d92a92a8ee5dcb77baeff40126244c48",
+  "vintage": "current; revisions retained as immutable snapshots",
+  "volume_unit": "USDT quote turnover"
+}

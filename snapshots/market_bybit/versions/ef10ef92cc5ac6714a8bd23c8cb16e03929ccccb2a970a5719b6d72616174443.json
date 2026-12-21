@@ -1,0 +1,20 @@
+{
+  "dataset": "market_bybit",
+  "downloaded_at": "2026-12-21T15:03:18.685525+00:00",
+  "funding_unit": "sum of realized funding fractions per UTC day",
+  "note": "Current-vintage API history; publication delays and historical revisions are not independently reconstructed.",
+  "observation_end": "2026-12-20T00:00:00+00:00",
+  "oi_note": "Bybit native BTC OI converted to USD with daily open; venue-reported coverage.",
+  "price_instrument": "USDT perpetual",
+  "retrieved_at": "2026-12-21T15:03:17.468335+00:00",
+  "rows": 813,
+  "schema_version": 1,
+  "sha256": "1c26ff7db6e9b764d5517e6a381c198a6fcbe46e1170218446c26f74e77503bf",
+  "source": "bybit",
+  "symbol": "BTCUSDT",
+  "synthetic": false,
+  "validation": "passed",
+  "version_id": "ef10ef92cc5ac6714a8bd23c8cb16e03929ccccb2a970a5719b6d72616174443",
+  "vintage": "current; revisions retained as immutable snapshots",
+  "volume_unit": "USDT quote turnover"
+}
