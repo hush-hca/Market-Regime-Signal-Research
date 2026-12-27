@@ -1,0 +1,13 @@
+{
+  "dataset": "option_instruments",
+  "license": "Provider public API terms; review before redistribution",
+  "retrieved_at": "2026-12-27T01:28:29.061800+00:00",
+  "rows": 952,
+  "schema_version": 1,
+  "sha256": "abef6200434a657fafd5678336d13dc3c356cdbdf0658b4bd7d8636e4c4c7ea8",
+  "source": "deribit",
+  "synthetic": false,
+  "validation": "passed",
+  "version_id": "7a63d51cba5ae7abfcf01cdca988ac6cd7bd0225fbdcec2885fc9115ee913692",
+  "vintage": "observed live"
+}
