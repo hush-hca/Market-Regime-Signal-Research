@@ -1,0 +1,13 @@
+{
+  "dataset": "option_quotes",
+  "license": "Provider public API terms; review before redistribution",
+  "retrieved_at": "2026-12-28T01:00:59.705958+00:00",
+  "rows": 459,
+  "schema_version": 1,
+  "sha256": "12bdc109d0f3d7367b083f1a907a25bdc541793aabbce85adefb99eafae51420",
+  "source": "deribit",
+  "synthetic": false,
+  "validation": "passed",
+  "version_id": "5b18567d7c93512fee6ed70c3e7dc7b7185acd97ce42414e72e9c89d50ba25fd",
+  "vintage": "observed live"
+}
